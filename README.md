@@ -2,7 +2,7 @@
 
 A checked list of places to list a SaaS or AI product: review sites, launch platforms, directories and AI directories. Each entry has the submission URL, whether a free listing exists and what it requires, whether you need an account, and the date it was last checked.
 
-<!-- COUNT:START -->42 directories · 33 loaded on the last check · updated 2026-11-16<!-- COUNT:END -->
+<!-- COUNT:START -->43 directories · 34 loaded on the last check · updated 2026-12-05<!-- COUNT:END -->
 
 It comes in three forms:
 
@@ -53,6 +53,7 @@ It comes in three forms:
 | [Fazier](https://fazier.com/) | ~40 | Yes | – | Yes | Dofollow | [Submit](https://fazier.com/launch) | Loaded 2026-11-16 | Login required to launch. |
 | [Launching Next](https://www.launchingnext.com/) | ~38 | Yes | $99 for review within one business day | No | Dofollow | [Submit](https://www.launchingnext.com/submit/) | Loaded 2026-11-16 | Long form, no account. The page says submitting is free. |
 | [TinyLaunch](https://www.tinylaunch.com/) | ~35 | Yes | – | Yes | Dofollow | [Submit](https://www.tinylaunch.com/submit) | Loaded 2026-11-16 | The submit URL redirects to login. |
+| [RadarMakers](https://radarmakers.com/) | ~0 | Yes | – | Yes | Nofollow | [Submit](https://radarmakers.com/submit) | Loaded 2026-12-05 | Free listing for indie makers. Products are reviewed before they go public. Outbound links on listings are nofollow by default. |
 
 ### General directories
 

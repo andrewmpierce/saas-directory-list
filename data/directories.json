@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-05",
   "fields": {
     "free": "yes | badge (free only with their badge or a link on your site) | no | unknown",
     "account": "yes (sign-in needed to submit) | no | unknown",
@@ -664,6 +664,21 @@
       "operator": "list maintainer",
       "llms_txt": true,
       "captcha": false
+    },
+    {
+      "name": "RadarMakers",
+      "url": "https://radarmakers.com/",
+      "submit_url": "https://radarmakers.com/submit",
+      "type": "launch platform",
+      "dr": 0,
+      "free": "yes",
+      "paid": "",
+      "account": "yes",
+      "link": "nofollow",
+      "check": "page loaded",
+      "checked": "2026-12-05",
+      "terms_reviewed": "2026-12-05",
+      "notes": "Free listing for indie makers. Products are reviewed before they go public. Outbound links on listings are nofollow by default."
     }
   ]
 }
