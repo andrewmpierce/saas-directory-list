@@ -33,11 +33,11 @@ def table(kinds):
         "| Directory | DR | Free? | Paid | Account | Link | Submit | Checked | Notes |",
         "|---|---|---|---|---|---|---|---|---|",
     ]
-    picked = sorted((r for r in rows if r["type"] in kinds), key=lambda r: (-r["dr"], r["name"].lower()))
+    picked = sorted((r for r in rows if r["type"] in kinds), key=lambda r: (-(r["dr"] or 0), r["name"].lower()))
     for r in picked:
         name = f"[{r['name']}]({r['url']})" + (" ◆" if r.get("operator") else "")
         out.append("| " + " | ".join(cell(x) for x in (
-            name, f"~{r['dr']}", FREE[r["free"]], r["paid"] or "–", ACCOUNT[r["account"]], r["link"].capitalize(),
+            name, (f"~{r['dr']}" if r["dr"] else "–"), FREE[r["free"]], r["paid"] or "–", ACCOUNT[r["account"]], r["link"].capitalize(),
             f"[Submit]({r['submit_url']})", f"{CHECK[r['check']]} {r['checked']}", r["notes"] or "–",
         )) + " |")
     return "\n".join(out)
@@ -60,6 +60,6 @@ fields = ["name", "url", "submit_url", "type", "dr", "free", "paid", "account", 
 with (ROOT / "data" / "directories.csv").open("w", newline="") as handle:
     writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore")
     writer.writeheader()
-    for r in sorted(rows, key=lambda r: (-r["dr"], r["name"].lower())):
+    for r in sorted(rows, key=lambda r: (-(r["dr"] or 0), r["name"].lower())):
         writer.writerow({k: r.get(k, "") for k in fields})
 print(f"{len(rows)} directories written to README.md and data/directories.csv")

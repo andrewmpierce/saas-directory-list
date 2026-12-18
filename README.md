@@ -2,7 +2,7 @@
 
 A checked list of places to list a SaaS or AI product: review sites, launch platforms, directories and AI directories. Each entry has the submission URL, whether a free listing exists and what it requires, whether you need an account, and the date it was last checked.
 
-<!-- COUNT:START -->42 directories · 33 loaded on the last check · updated 2026-11-16<!-- COUNT:END -->
+<!-- COUNT:START -->48 directories · 39 loaded on the last check · updated 2026-12-18<!-- COUNT:END -->
 
 It comes in three forms:
 
@@ -14,7 +14,7 @@ It comes in three forms:
 
 | Column | Meaning |
 |---|---|
-| DR | Approximate Ahrefs Domain Rating when the terms were last reviewed. It drifts; treat it as a rough guide. |
+| DR | Approximate Ahrefs Domain Rating when the terms were last reviewed. It drifts; treat it as a rough guide. – means the site is too new to have one. |
 | Free? | **Yes**: a free listing exists. **With badge**: free only if you put their badge or a link on your site. **No**: paid only. **Unknown**: not confirmed, or reports differ. |
 | Paid | What the paid option is, where one was seen. Prices change often, so most rows describe the option and leave the number to the site. |
 | Account | Whether you must sign in before you can submit. |
@@ -79,6 +79,12 @@ It comes in three forms:
 | [TheDevToolsList](https://thedevtoolslist.com/) ◆ | ~39 | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://thedevtoolslist.com/submit/) | Loaded 2026-11-16 | One-page form. Free listing needs the site's badge on the submitted website and is removed after 21 days without it. Featured can add sister directories to the same order for $10 each. Developer tools by workflow stage. |
 | [IndieLineup](https://indielineup.com/) ◆ | ~38 | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://indielineup.com/submit/) | Loaded 2026-11-16 | One-page form. Free listing needs the site's badge on the submitted website and is removed after 21 days without it. Featured can add sister directories to the same order for $10 each. Indie products and side projects. |
 | [TheDevToolsIndex](https://thedevtoolsindex.com/) ◆ | ~36 | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://thedevtoolsindex.com/submit/) | Loaded 2026-11-16 | One-page form. Free listing needs the site's badge on the submitted website and is removed after 21 days without it. Featured can add sister directories to the same order for $10 each. Developer tools by language and stack. |
+| [TheAgentSkillsDir](https://theagentskillsdir.com/) ◆ | – | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://theagentskillsdir.com/submit/) | Loaded 2026-12-18 | One-page form. Free listing needs the site's badge on the submitted website. Launched December 2026 with few listings so far. Lists one kind of product only: Agent skills by the job they do. |
+| [TheExtensionsDir](https://theextensionsdir.com/) ◆ | – | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://theextensionsdir.com/submit/) | Loaded 2026-12-18 | One-page form. Free listing needs the site's badge on the submitted website. Launched December 2026 with few listings so far. Lists one kind of product only: Browser extensions by what they do. |
+| [TheMacAppsDir](https://themacappsdir.com/) ◆ | – | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://themacappsdir.com/submit/) | Loaded 2026-12-18 | One-page form. Free listing needs the site's badge on the submitted website. Launched December 2026 with few listings so far. Lists one kind of product only: Native Mac apps by function. |
+| [TheMCPDir](https://themcpdir.com/) ◆ | – | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://themcpdir.com/submit/) | Loaded 2026-12-18 | One-page form. Free listing needs the site's badge on the submitted website. Launched December 2026 with few listings so far. Lists one kind of product only: MCP servers by what they connect to. |
+| [TheMobileAppsDir](https://themobileappsdir.com/) ◆ | – | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://themobileappsdir.com/submit/) | Loaded 2026-12-18 | One-page form. Free listing needs the site's badge on the submitted website. Launched December 2026 with few listings so far. Lists one kind of product only: iPhone and Android apps by purpose. |
+| [TheOpenSourceDir](https://theopensourcedir.com/) ◆ | – | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://theopensourcedir.com/submit/) | Loaded 2026-12-18 | One-page form. Free listing needs the site's badge on the submitted website. Launched December 2026 with few listings so far. Lists one kind of product only: Open-source projects by use. |
 
 ### AI directories
 
@@ -116,7 +122,7 @@ The skill covers the order to try things in (a site's own `/llms.txt` or API fir
 
 ## Disclosure
 
-I run eight of the directories here: TheSaaSDir, TheAIToolsDir, SaaSLineup, TheDevToolsDir, TheMicroSaaSDir, TheDevToolsList, IndieLineup and TheDevToolsIndex. They are marked ◆, use the same columns as every other row, and are sorted by DR like the rest. Their free listings require a badge, which the Free? column says.
+I run fourteen of the directories here: TheSaaSDir, TheAIToolsDir, SaaSLineup, TheDevToolsDir, TheMicroSaaSDir, TheDevToolsList, IndieLineup and TheDevToolsIndex, plus six that launched in December 2026 and each list one kind of product (TheMacAppsDir, TheAgentSkillsDir, TheMCPDir, TheOpenSourceDir, TheExtensionsDir and TheMobileAppsDir). They are marked ◆, use the same columns as every other row, and are sorted by DR like the rest. Their free listings require a badge, which the Free? column says.
 
 ## Updating the list
 
