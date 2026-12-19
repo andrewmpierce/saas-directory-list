@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "fields": {
     "free": "yes | badge (free only with their badge or a link on your site) | no | unknown",
     "account": "yes (sign-in needed to submit) | no | unknown",
@@ -370,6 +370,21 @@
       "checked": "2026-11-16",
       "terms_reviewed": "2026-10",
       "notes": ""
+    },
+    {
+      "name": "CodeTrendy",
+      "url": "https://codetrendy.com/",
+      "submit_url": "https://codetrendy.com/submit",
+      "type": "directory",
+      "dr": null,
+      "free": "badge",
+      "paid": "one-time plans from $21, no badge",
+      "account": "yes",
+      "link": "mixed",
+      "check": "page loaded",
+      "checked": "2026-12-19",
+      "terms_reviewed": "2026-12-19",
+      "notes": "Free listing needs the site's badge on the submitted homepage, waits at least 30 days and is shown as Unverified. Free listings link nofollow, paid ones followed. Startups, dev tools and online products."
     },
     {
       "name": "Twelve Tools",
