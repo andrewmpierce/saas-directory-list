@@ -2,7 +2,7 @@
 
 A checked list of places to list a SaaS or AI product: review sites, launch platforms, directories and AI directories. Each entry has the submission URL, whether a free listing exists and what it requires, whether you need an account, and the date it was last checked.
 
-<!-- COUNT:START -->48 directories · 39 loaded on the last check · updated 2026-12-18<!-- COUNT:END -->
+<!-- COUNT:START -->49 directories · 40 loaded on the last check · updated 2026-12-19<!-- COUNT:END -->
 
 It comes in three forms:
 
@@ -64,6 +64,7 @@ It comes in three forms:
 | [Ramen Tools](https://ramen.tools/) | ~47 | Yes | paid extras | Yes | Dofollow | [Submit](https://ramen.tools/) | Loaded 2026-11-16 | No direct submission URL; sign in to add a product. |
 | [SaaSCity](https://saascity.io/) | ~35 | Unknown | $99 option shown | Unknown | Dofollow | [Submit](https://saascity.io/submit) | Loaded 2026-11-16 | The submit URL redirects to a listing page; a free path was not confirmed. |
 | [Startup Buffer](https://startupbuffer.com/) | ~30 | Yes | – | Unknown | Dofollow | [Submit](https://startupbuffer.com/site/submit) | Blocked 2026-11-16 | – |
+| [CodeTrendy](https://codetrendy.com/) | – | With badge | one-time plans from $21, no badge | Yes | Mixed | [Submit](https://codetrendy.com/submit) | Loaded 2026-12-19 | Free listing needs the site's badge on the submitted homepage, waits at least 30 days and is shown as Unverified. Free listings link nofollow, paid ones followed. Startups, dev tools and online products. |
 
 ### Badge-exchange directories
 
