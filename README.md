@@ -2,7 +2,7 @@
 
 A checked list of places to list a SaaS or AI product: review sites, launch platforms, directories and AI directories. Each entry has the submission URL, whether a free listing exists and what it requires, whether you need an account, and the date it was last checked.
 
-<!-- COUNT:START -->48 directories · 39 loaded on the last check · updated 2026-12-18<!-- COUNT:END -->
+<!-- COUNT:START -->49 directories · 40 loaded on the last check · updated 2026-12-18<!-- COUNT:END -->
 
 It comes in three forms:
 
@@ -91,6 +91,7 @@ It comes in three forms:
 | Directory | DR | Free? | Paid | Account | Link | Submit | Checked | Notes |
 |---|---|---|---|---|---|---|---|---|
 | [There's An AI For That](https://theresanaiforthat.com/) | ~76 | No | paid launch, prices on the page | Yes | Dofollow | [Submit](https://theresanaiforthat.com/launch/) | Loaded 2026-11-16 | – |
+| [Tool Index](https://toolindex.net/) | ~71 | With badge | from $29.99 | No | Dofollow | [Submit](https://toolindex.net/submit) | Loaded 2026-12-22 | Free listings need a link back on your site and wait about four weeks. |
 | [TheAIToolsDir](https://theaitoolsdir.com/) ◆ | ~57 | With badge | $19 one-time, no badge | No | Dofollow | [Submit](https://theaitoolsdir.com/submit/) | Loaded 2026-11-16 | One-page form. Free listing needs the site's badge on the submitted website and is removed after 21 days without it. Featured can add sister directories to the same order for $10 each. AI tools only. |
 | [FutureTools](https://futuretools.io/) | ~50 | Yes | – | Unknown | Dofollow | [Submit](https://futuretools.io/submit-a-tool) | Loaded 2026-11-16 | Single form on the page; listing is at the editor's discretion. |
 | [Toolify](https://www.toolify.ai/) | ~48 | No | paid submission | Yes | Dofollow | [Submit](https://www.toolify.ai/submit) | Blocked 2026-11-16 | – |
