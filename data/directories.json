@@ -417,6 +417,21 @@
       "notes": ""
     },
     {
+      "name": "Tool Index",
+      "url": "https://toolindex.net/",
+      "submit_url": "https://toolindex.net/submit",
+      "type": "AI directory",
+      "dr": 71,
+      "free": "badge",
+      "paid": "from $29.99",
+      "account": "no",
+      "link": "dofollow",
+      "check": "page loaded",
+      "checked": "2026-12-22",
+      "terms_reviewed": "",
+      "notes": "Free listings need a link back on your site and wait about four weeks."
+    },
+    {
       "name": "FutureTools",
       "url": "https://futuretools.io/",
       "submit_url": "https://futuretools.io/submit-a-tool",
