@@ -2,7 +2,7 @@
 
 A checked list of places to list a SaaS or AI product: review sites, launch platforms, directories and AI directories. Each entry has the submission URL, whether a free listing exists and what it requires, whether you need an account, and the date it was last checked.
 
-<!-- COUNT:START -->48 directories · 39 loaded on the last check · updated 2026-12-18<!-- COUNT:END -->
+<!-- COUNT:START -->49 directories · 40 loaded on the last check · updated 2026-12-18<!-- COUNT:END -->
 
 It comes in three forms:
 
@@ -47,6 +47,7 @@ It comes in three forms:
 | [BetaList](https://betalist.com/) | ~65 | Unknown | paid expedited review | Yes | Dofollow | [Submit](https://betalist.com/submissions/new) | Loaded 2026-11-16 | Login and CAPTCHA on the submission page. Reports differ on whether a free queue is still open. |
 | [Peerlist](https://peerlist.io/) | ~63 | Yes | – | Yes | Dofollow | [Submit](https://peerlist.io/launchpad) | Blocked 2026-11-16 | – |
 | [Uneed](https://www.uneed.best/) | ~57 | Yes | paid options | Yes | Dofollow | [Submit](https://www.uneed.best/submit-a-tool) | Loaded 2026-11-16 | Login and CAPTCHA on the submission page; the free path is a queue. |
+| [SwipeToLaunch](https://swipetolaunch.com/) | ~53 | With badge | from $9 one-time, no badge | Yes | Dofollow | [Submit](https://swipetolaunch.com/submit) | Loaded 2026-12-26 | Form opens without a login; sign-in is the last step. The free listing needs the site's badge on your homepage and the link is nofollow if the badge is removed. |
 | [FoundrList](https://www.foundrlist.com/) | ~45 | Yes | – | Yes | Dofollow | [Submit](https://www.foundrlist.com/submit) | Loaded 2026-11-16 | The submit URL redirects to a sign-in page that also describes a launch agent. |
 | [MicroLaunch](https://microlaunch.net/) | ~45 | Unknown | paid options | Yes | Dofollow | [Submit](https://microlaunch.net/) | Loaded 2026-11-16 | No direct submission URL without an account. Reports differ on whether a free path remains. |
 | [StartupBase](https://startupbase.io/) | ~45 | Yes | $29 and $39 options shown | Yes | Dofollow | [Submit](https://startupbase.io/launch) | Loaded 2026-11-16 | The launch page offers a free launch and says a do-follow link is earned. |
